@@ -1,4 +1,4 @@
-This chapter captures most of components used in power electronics system and provides a good guideline on how to learn understand, uses these components
+This chapter captures most of the components used in power electronics system and provides a good guideline on how to learn understand, and uses these components
 
 
 # MOSFET
@@ -18,10 +18,18 @@ C3M0065100K datasheet: https://assets.wolfspeed.com/uploads/2020/12/c3m0065100k.
 ![image](https://user-images.githubusercontent.com/125828961/219977337-fb2c9b51-d6e4-4d1f-aca5-e492d09a588c.png)
 | Symbol | Question | Answer |
 | :---         |     :---       |         :---  |
-| VDSmax   | what does the parameter mean?     | git status    |
-|      | Why is there a block voltage limit of MOSFET? why is it not infinite?       | git diff      |
-|      | If voltage reaches this voltage, what would happen?       | git diff      |
-|      | How to make it higher or lower? and what are the limitations and trade-offs?       | git diff      |Why there is a specific testing conditon? How would the testing condition affect the result? | git diff      |
+| VDSmax   | what does the parameter mean?     | fill up    |
+|      | Why is there a block voltage limit of MOSFET? why is it not infinite?       | fill up      |
+|      | If voltage reaches this voltage, what would happen?       | fill up      |
+|      | How to make it higher or lower? and what are the limitations and trade-offs?       | fill up      |Why there is a specific testing condition? How would the testing condition affect the result? | fill up      |
+| VGSmax   | what does the parameter mean?     | fill up    |
+|      | Why is there a gate voltage limit of MOSFET? why is it not infinite?       | fill up      |
+|      | If voltage reaches this voltage, what would happen?       | fill up      |
+|      | How to make it higher or lower? and what are the limitations and trade-offs?       | fill up      |
+|      | Why there is a specific testing condition? How would the testing condition affect the result? | fill up      |
+|      | Why there is a dynamic limit and statics limit? | fill up      |
+
+Please following the datasheet parameter table and curves and fill up all your questions and answers for your question.
 
 
 
