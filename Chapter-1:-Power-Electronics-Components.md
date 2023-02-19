@@ -14,6 +14,15 @@ Take the breakdown voltage as an example, can you explain to me:
 We should ask ourselves the above questions for all parameters in the above table and in the datasheet.
 Here I prepare a table for all parameters of MOSFET. And please do this exercise and fill it up.
  
+C3M0065100K datasheet: https://assets.wolfspeed.com/uploads/2020/12/c3m0065100k.pdf
+![image](https://user-images.githubusercontent.com/125828961/219977337-fb2c9b51-d6e4-4d1f-aca5-e492d09a588c.png)
+| Symbol | Question | Answer |
+| :---         |     :---       |         :---  |
+| VDSmax   | what does the parameter mean?     | git status    |
+|      | Why is there a block voltage limit of MOSFET? why is it not infinite?       | git diff      |
+|      | If voltage reaches this voltage, what would happen?       | git diff      |
+|      | How to make it higher or lower? and what are the limitations and trade-offs?       | git diff      |Why there is a specific testing conditon? How would the testing condition affect the result? | git diff      |
+
 
 
 
