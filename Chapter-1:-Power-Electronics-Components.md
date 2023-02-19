@@ -28,8 +28,10 @@ C3M0065100K datasheet: https://assets.wolfspeed.com/uploads/2020/12/c3m0065100k.
 |      | How to make it higher or lower? and what are the limitations and trade-offs?       | fill up      |
 |      | Why there is a specific testing condition? How would the testing condition affect the result? | fill up      |
 |      | Why there is a dynamic limit and statics limit? | fill up      |
+| VGSop    | fill up by you | fill up by you    |
+| ID    | fill up by you | fill up by you    |
 
-Please following the datasheet parameter table and curves and fill up all your questions and answers for your question.
+Please follow the datasheet parameter table and curves and fill up all your questions and answers for your question.
 
 
 
