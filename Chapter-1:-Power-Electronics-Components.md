@@ -4,6 +4,5 @@ This chapter captures most of components used in power electronics system and pr
 # MOSFET
 # Gate Drive
 # Magnetics
-# Aux Power Supply
 # Thermal System
 # Mechanical system
