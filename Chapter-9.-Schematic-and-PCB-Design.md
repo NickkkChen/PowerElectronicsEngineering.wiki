@@ -33,6 +33,9 @@ Naming Convention:
 
 
 # Layout Checklist:
+Make sure all parts are in vault before release
+repour venting/thieving
+
 * Testing pad no solder/paste layer
 * remove unused pads
 
