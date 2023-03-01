@@ -22,24 +22,24 @@ Naming Convention:
 * Design notes required for each sub-circuits
 * Sheet Symbol Parameter can set Net Class Name
 
-Design:
+# Design Checklist:
 
-Connector: EHS clearance, robust for cycle time, easy for manufacturing, sealed connector, stiff and not knock-off
-Input ZSD protection: capacitor 0603 
-CM voltage range and over-voltage range
-Hot-plug in overvoltage
-TVS diode usually fails short and we should make sure TVS doesn't fail
-FB, chokes required to reduce noise emission
+* Connector: EHS clearance, robust for cycle time, easy for manufacturing, sealed connector, stiff and not knock-off
+* Input ZSD protection: capacitor 0603 
+* CM voltage range and over-voltage range
+* Hot-plug in overvoltage
+* TVS diode usually fails short and we should make sure TVS doesn't fail
+* FB, chokes required to reduce noise emission
 
 
-Layout:
-Testing pad no solder/paste layer
-remove unused pads
+# Layout Checklist:
+* Testing pad no solder/paste layer
+* remove unused pads
 
-Ycap put close to AC, DC terminals
-PCB stack up: copper thickness, insulation material, voltage insulation
-thicker copper, bigger pitch of trace and size of drills
-Trace width calculator (cooling factor, frequency, copper oz, length)
+* Ycap put close to AC, DC terminals
+* PCB stack up: copper thickness, insulation material, voltage insulation
+* thicker copper, bigger pitch of trace and size of drills
+* Trace width calculator (cooling factor, frequency, copper oz, length)
 
 
 
