@@ -40,6 +40,12 @@ Naming Convention:
 * PCB stack up: copper thickness, insulation material, voltage insulation
 * thicker copper, bigger pitch of trace and size of drills
 * Trace width calculator (cooling factor, frequency, copper oz, length)
+* Screw/through-hole clearance
+* High profile component edge clearance
+* Testing pad clearance
+* Capacitor/inductor clearance
+
+
 
 
 
