@@ -47,6 +47,7 @@ repour venting/thieving
 * High profile component edge clearance
 * Testing pad clearance
 * Capacitor/inductor clearance
+* big resistor crack due to PCB bending
 
 
 
