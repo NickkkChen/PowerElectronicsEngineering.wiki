@@ -30,6 +30,7 @@ Naming Convention:
 * Hot-plug in overvoltage
 * TVS diode usually fails short and we should make sure TVS doesn't fail
 * FB, chokes required to reduce noise emission
+* Ycap at all terminals
 
 
 # Layout Checklist:
