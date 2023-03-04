@@ -3,7 +3,7 @@ Project option:
 * set inapplicable revision state to "no report'
 * Open all Error Reporting and Connection Matrix during the early design
 
-* Document Information(Part number, Engineer)
+* Check item number at bottom of each schematic sheet for correct PN Document Information(Part number, Engineer)
 * Revision control Info
 * BlockDiagram
 * Common parts lib and alternative parts lib
@@ -34,7 +34,10 @@ Naming Convention:
 
 
 # Layout Checklist:
-Make sure all parts are in vault before release
+
+Check revision number to match PCB
+Download latest vault components; Make sure all parts are in vault before release
+Check clearances and creepage and check order (inner/outer)
 repour venting/thieving
 
 * Testing pad no solder/paste layer
