@@ -7,7 +7,8 @@ Project option:
 * Revision control Info
 * BlockDiagram
 * Common parts lib and alternative parts lib
-* 
+
+
 Naming Convention:
 * ECU-SIGNAL-NAME-DOMAIN
 * ECU-SIGNAL-NAME-L-DOMAIN
@@ -31,6 +32,8 @@ Naming Convention:
 * TVS diode usually fails short and we should make sure TVS doesn't fail
 * FB, chokes required to reduce noise emission
 * Ycap at all terminals
+* AUX power supply current rating note
+* Low power consumption note
 
 
 # Layout Checklist:
@@ -39,6 +42,10 @@ Check revision number to match PCB
 Download latest vault components; Make sure all parts are in vault before release
 Check clearances and creepage and check order (inner/outer)
 repour venting/thieving
+
+* signal boundary 
+* signal shielding layer
+
 
 * Testing pad no solder/paste layer
 * remove unused pads
