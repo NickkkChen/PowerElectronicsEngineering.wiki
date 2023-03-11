@@ -62,6 +62,15 @@ repour venting/thieving
 
 
 
+DRC Cleanup:
+1. Breakdown DRC into different categories: ICT, shorting nets, clearance violation, PCB DFM constraint, Fabrication testing pad, un-routed net
+2. Breakdown DRC into different sections of PCB
+3. Breakdown DRC resolve time for different issue, violation clearance gap distribution
+![image](https://user-images.githubusercontent.com/125828961/224456881-c6974cd9-6f42-41f5-92f7-5f47de07cbf0.png)
+4.
+
+
+
 
 
 
