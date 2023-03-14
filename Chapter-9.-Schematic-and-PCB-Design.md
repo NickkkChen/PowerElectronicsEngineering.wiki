@@ -72,6 +72,11 @@ DRC Cleanup:
 
 
 
+Gate driver design:
+* starting with higher gate ressitance
+
+
+
 
 
 
