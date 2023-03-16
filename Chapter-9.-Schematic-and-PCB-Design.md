@@ -69,11 +69,14 @@ DRC Cleanup:
 ![image](https://user-images.githubusercontent.com/125828961/224456881-c6974cd9-6f42-41f5-92f7-5f47de07cbf0.png)
 * Net class review
 
-
+Priority:
+1. functionality
+2. manufacturing
+3. cost reduction
 
 
 Gate driver design:
-* starting with higher gate ressitance
+* starting with higher gate resistance
 
 
 
