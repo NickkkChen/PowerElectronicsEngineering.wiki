@@ -43,6 +43,8 @@ Download latest vault components; Make sure all parts are in vault before releas
 Check clearances and creepage and check order (inner/outer)
 repour venting/thieving
 
+Have some space at edge for signal routing; good place to route without high power trace
+
 * signal boundary 
 * signal shielding layer
 
