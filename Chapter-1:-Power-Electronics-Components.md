@@ -36,8 +36,8 @@ Please follow the datasheet parameter table and curves and fill up all your ques
 
 Voltage blocking capability: 
 1. Voltage vs FIT
-![download](https://github.com/user-attachments/assets/56328a28-c80f-40b1-bdc5-b0c9e7beaa0c)
-https://www.wolfspeed.com/knowledge-center/article/a-designers-guide-to-silicon-carbide-quality-qualification-and-long-term-reliability/
+*  ![download](https://github.com/user-attachments/assets/56328a28-c80f-40b1-bdc5-b0c9e7beaa0c)
+*  https://www.wolfspeed.com/knowledge-center/article/a-designers-guide-to-silicon-carbide-quality-qualification-and-long-term-reliability/
 2. avalanching voltage at different temp, across different die
 3. avalanching energy characterization
 
