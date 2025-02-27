@@ -33,6 +33,11 @@ C3M0065100K datasheet: https://assets.wolfspeed.com/uploads/2020/12/c3m0065100k.
 
 Please follow the datasheet parameter table and curves and fill up all your questions and answers for your question.
 
+Voltage blocking capability: 
+1. Voltage vs FIT
+2. avalanching voltage at different temp, across different die
+3. avalanching energy characterization
+
 
 
 
